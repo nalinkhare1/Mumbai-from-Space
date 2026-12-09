@@ -94,7 +94,7 @@ No account or API key is needed. Downloads are cached, so later runs are fast.
 
 ## Data and credits
 
-- Landsat imagery courtesy of the U.S. Geological Survey, accessed through [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2).
-- Sentinel-2: contains modified Copernicus Sentinel data (2018, 2026), accessed through [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a). Scenes from 2022 onward have ESA's +1000 reflectance offset removed.
-- Boundary: [geoBoundaries](https://www.geoboundaries.org/) gbOpen IND ADM2, CC BY 4.0.
-- Code: MIT, see `LICENSE`.
+- Landsat imagery courtesy of the U.S. Geological Survey (public domain), accessed through [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2).
+- Sentinel-2: contains modified Copernicus Sentinel data (2018, 2026), used under the Copernicus free and open data licence, which permits commercial use. Accessed through [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a). Scenes from 2022 onward have ESA's +1000 reflectance offset removed.
+- Boundary: `greater_mumbai.geojson` is derived from [geoBoundaries](https://www.geoboundaries.org/) gbOpen IND ADM2 (source: Pathways Data Pvt. Ltd.) and is licensed under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Citation: Runfola, D. et al. (2020), geoBoundaries: A global database of political administrative boundaries, PLOS ONE 15(4): e0231866.
+- Code: MIT, see `LICENSE`. The MIT licence covers the code only, not the boundary file.
